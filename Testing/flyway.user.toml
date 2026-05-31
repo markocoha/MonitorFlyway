@@ -1,0 +1,9 @@
+[environments.development]
+url = "jdbc:sqlserver://20.240.217.15;authentication=sqlPassword;databaseName=northwind_dev;encrypt=mandatory;trustServerCertificate=true"
+user = "redgate"
+password = "${localSecret.Flyway Desktop f85d8a14-d82d-48e7-a35a-12a716bd60a7}"
+displayName = "Development database"
+
+[environments.target1]
+user = "redgate"
+password = "${localSecret.Flyway Desktop 169a68a1-86f9-465c-a6bd-0752d0682374}"
